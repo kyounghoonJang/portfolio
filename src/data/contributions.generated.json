@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T20:48:50.901Z",
+  "generatedAt": "2026-12-04T00:27:34.643Z",
   "username": "kyounghoonJang",
   "starThreshold": 5000,
   "projects": [
     {
       "repo": "traefik/traefik",
       "repoUrl": "https://github.com/traefik/traefik",
-      "stars": 65914,
+      "stars": 65938,
       "description": "The Cloud Native Application Proxy",
       "language": "Go",
       "prs": [
@@ -16,13 +16,6 @@
           "merged": true,
           "state": "merged",
           "createdAt": "2025-11-20T01:54:10Z"
-        },
-        {
-          "title": "feature: Supports AWS QUIC",
-          "url": "https://github.com/traefik/traefik/pull/12470",
-          "merged": false,
-          "state": "open",
-          "createdAt": "2025-12-26T08:16:18Z"
         },
         {
           "title": "Implement waiting for Nomad health status before service registration",
@@ -43,7 +36,7 @@
     {
       "repo": "apache/airflow",
       "repoUrl": "https://github.com/apache/airflow",
-      "stars": 47810,
+      "stars": 47830,
       "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
       "language": "Python",
       "prs": [
@@ -73,7 +66,7 @@
     {
       "repo": "podman-container-tools/podman",
       "repoUrl": "https://github.com/podman-container-tools/podman",
-      "stars": 33447,
+      "stars": 33449,
       "description": "Podman: A tool for managing OCI containers and pods.",
       "language": "Go",
       "prs": [
@@ -117,7 +110,7 @@
     {
       "repo": "floci-io/floci",
       "repoUrl": "https://github.com/floci-io/floci",
-      "stars": 32293,
+      "stars": 32316,
       "description": "Light, fluffy, and always free - The AWS Local Emulator alternative",
       "language": "Java",
       "prs": [
@@ -140,7 +133,7 @@
     {
       "repo": "cilium/cilium",
       "repoUrl": "https://github.com/cilium/cilium",
-      "stars": 25955,
+      "stars": 25963,
       "description": "eBPF-based Networking, Security, and Observability",
       "language": "Go",
       "prs": [
@@ -177,7 +170,7 @@
     {
       "repo": "openbao/openbao",
       "repoUrl": "https://github.com/openbao/openbao",
-      "stars": 9407,
+      "stars": 9430,
       "description": "OpenBao is a software solution to manage, store, and distribute sensitive data including secrets, certificates, and keys.",
       "language": "Go",
       "prs": [
